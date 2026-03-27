@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BACKGROUND */
+.bg {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6")
+    no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* DARK OVERLAY FOR BETTER TEXT VISIBILITY */
+.bg::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45); /* IMPORTANT FIX */
+  top: 0;
+  left: 0;
+}
+
+/* WRAPPER */
+.wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+
+/* LEFT TEXT */
+.left {
+  color: #ffffff;
+  max-width: 320px;
+}
+
+.left h1 {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.left p {
+  margin-top: 10px;
+  color: #ddd;
+}
+
+/* FORM CARD */
+.card {
+  width: 520px;
+  padding: 30px;
+  border-radius: 16px;
+
+  /* BETTER GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+
+  /* ADD BORDER FOR CLARITY */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  color: #fff;
+}
+
+/* TITLE */
+.card h2 {
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+/* FIELD */
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* INPUT */
+input {
+  padding: 10px 5px;
+  border: none;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+/* PLACEHOLDER FIX */
+input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* FOCUS EFFECT */
+input:focus {
+  border-bottom: 2px solid #00e676;
+}
+
+/* ERROR TEXT */
+span {
+  font-size: 11px;
+  color: #ff8a80;
+  margin-top: 3px;
+}
+
+/* CHECKBOX */
+.check {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #eee;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+
+  background: #1b5e20;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2e7d32;
+  transform: scale(1.02);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .wrapper {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
